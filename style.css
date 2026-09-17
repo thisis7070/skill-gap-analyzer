@@ -1,11 +1,9 @@
 
-/* Remove default spacing problems */
 * {
     box-sizing: border-box;
 }
 
 
-/* Main page */
 body {
     margin: 0;
     min-height: 100vh;
@@ -20,7 +18,8 @@ body {
 }
 
 
-/* Login Box */
+/* LOGIN */
+
 .login-box {
     width: 410px;
 
@@ -34,11 +33,11 @@ body {
 }
 
 
-/* Headings */
 h1 {
     text-align: center;
     margin-bottom: 45px;
 }
+
 
 h2 {
     text-align: center;
@@ -46,7 +45,6 @@ h2 {
 }
 
 
-/* Labels */
 .box {
     display: block;
 
@@ -57,21 +55,7 @@ h2 {
 }
 
 
-/* Text input */
-input {
-    width: 100%;
-
-    padding: 12px;
-
-    border: 1px solid #aaa;
-
-    border-radius: 5px;
-
-    font-size: 14px;
-}
-
-
-/* Select */
+input,
 select {
     width: 100%;
 
@@ -87,7 +71,6 @@ select {
 }
 
 
-/* Input and Select focus */
 input:focus,
 select:focus {
     outline: none;
@@ -96,7 +79,6 @@ select:focus {
 }
 
 
-/* Buttons */
 button {
     width: 100%;
 
@@ -118,13 +100,13 @@ button {
 }
 
 
-/* Button hover */
 button:hover {
     background-color: #3451c7;
 }
 
 
-/* Dashboard */
+/* DASHBOARD */
+
 .dashboard {
     width: 600px;
 
@@ -140,13 +122,11 @@ button:hover {
 }
 
 
-/* Dashboard buttons */
 .dashboard-buttons {
     margin-top: 30px;
 }
 
 
-/* Dashboard button spacing */
 .dashboard-buttons button {
     margin: 10px;
 

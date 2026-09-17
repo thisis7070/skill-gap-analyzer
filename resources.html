@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Manage Learning Resources</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <h1>Manage Learning Resources</h1>
+
+        <p>
+            Add learning resources for different skills.
+        </p>
+
+        <!-- Add Resource Form -->
+
+        <form id="resourceForm">
+
+            <label class="box">
+                Resource Name
+            </label>
+
+            <input
+                type="text"
+                id="resourceName"
+                placeholder="Example: Python Tutorial"
+            >
+
+            <label class="box">
+                Skill
+            </label>
+
+            <input
+                type="text"
+                id="resourceSkill"
+                placeholder="Example: Python"
+            >
+
+            <label class="box">
+                Resource Link
+            </label>
+
+            <input
+                type="url"
+                id="resourceLink"
+                placeholder="https://example.com"
+            >
+
+            <button type="submit">
+                Add Resource
+            </button>
+
+        </form>
+
+        <hr>
+
+        <!-- Saved Resources -->
+
+        <h2>Saved Learning Resources</h2>
+
+        <div id="resourceList">
+            <!-- Resources will appear here -->
+        </div>
+
+        <br>
+
+        <button onclick="goToAdminDashboard()">
+            Back to Admin Dashboard
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

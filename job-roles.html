@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Manage Job Roles</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <h1>Manage Job Roles</h1>
+
+        <p>
+            Add job roles for the Skill Gap Analyzer.
+        </p>
+
+
+        <form id="jobRoleForm">
+
+            <label class="box">
+                Job Role
+            </label>
+
+            <input
+                type="text"
+                id="roleName"
+                placeholder="Enter job role"
+            >
+
+
+            <button type="submit">
+                Add Job Role
+            </button>
+
+        </form>
+
+
+        <h2>
+            Saved Job Roles
+        </h2>
+
+        <div id="roleList">
+        </div>
+
+
+        <button onclick="goToAdminDashboard()">
+            Back to Admin Dashboard
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+

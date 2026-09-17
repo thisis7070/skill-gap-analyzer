@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Learning Roadmap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <h1>My Learning Roadmap</h1>
+
+        <p>
+            Follow this roadmap to improve your missing skills.
+        </p>
+
+        <!-- Roadmap -->
+
+        <div id="roadmapList">
+
+            <div class="roadmap-item">
+
+                <h2>Step 1: Learn HTML</h2>
+
+                <p>
+                    Learn the basic structure of web pages,
+                    headings, paragraphs, forms and tables.
+                </p>
+
+                <button onclick="completeRoadmapStep(1)">
+                    Mark as Completed
+                </button>
+
+            </div>
+
+
+            <div class="roadmap-item">
+
+                <h2>Step 2: Learn CSS</h2>
+
+                <p>
+                    Learn styling, layouts, colors,
+                    flexbox and responsive design.
+                </p>
+
+                <button onclick="completeRoadmapStep(2)">
+                    Mark as Completed
+                </button>
+
+            </div>
+
+
+            <div class="roadmap-item">
+
+                <h2>Step 3: Learn JavaScript</h2>
+
+                <p>
+                    Learn variables, functions, conditions,
+                    loops, arrays and DOM manipulation.
+                </p>
+
+                <button onclick="completeRoadmapStep(3)">
+                    Mark as Completed
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <hr>
+
+
+        <!-- Progress -->
+
+        <h2>My Progress</h2>
+
+        <p>
+            Completed Steps:
+            <strong id="completedSteps">0</strong>
+        </p>
+
+        <p>
+            Progress:
+            <strong id="roadmapProgress">0%</strong>
+        </p>
+
+
+        <br>
+
+
+        <button onclick="goToStudentDashboard()">
+            Back to Student Dashboard
+        </button>
+
+        <button onclick="logout()">
+            Logout
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

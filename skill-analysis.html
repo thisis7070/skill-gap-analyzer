@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Skill Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <h1>Skill Analysis</h1>
+
+        <p>
+            Compare your skills with the skills required for your target job role.
+        </p>
+
+        <!-- Target Job Role -->
+
+        <label class="box">
+            Select Target Job Role
+        </label>
+
+        <select id="targetRole">
+
+            <option value="">
+                Select Job Role
+            </option>
+
+            <option value="Web Developer">
+                Web Developer
+            </option>
+
+            <option value="Python Developer">
+                Python Developer
+            </option>
+
+            <option value="Data Analyst">
+                Data Analyst
+            </option>
+
+            <option value="Software Developer">
+                Software Developer
+            </option>
+
+        </select>
+
+
+        <!-- Student Skills -->
+
+        <label class="box">
+            Enter Your Skills
+        </label>
+
+        <input
+            type="text"
+            id="studentSkills"
+            placeholder="Example: HTML, CSS, JavaScript"
+        >
+
+        <p>
+            Enter multiple skills separated by commas.
+        </p>
+
+
+        <!-- Analyze Button -->
+
+        <button onclick="analyzeSkills()">
+            Analyze My Skills
+        </button>
+
+
+        <hr>
+
+
+        <!-- Analysis Result -->
+
+        <h2>Analysis Result</h2>
+
+        <div id="analysisResult">
+
+            <p>
+                Match Percentage:
+                <strong id="matchPercentage">0%</strong>
+            </p>
+
+            <p>
+                Matched Skills:
+                <span id="matchedSkills">None</span>
+            </p>
+
+            <p>
+                Missing Skills:
+                <span id="missingSkills">None</span>
+            </p>
+
+        </div>
+
+
+        <br>
+
+        <button onclick="goToStudentDashboard()">
+            Back to Student Dashboard
+        </button>
+
+        <button onclick="logout()">
+            Logout
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html><!DOCTYPE html>
+<html>
+
+<head>
+    <title>Skill Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <h1>Skill Analysis</h1>
+
+        <p>
+            Compare your skills with the skills required for your target job role.
+        </p>
+
+        <!-- Target Job Role -->
+
+        <label class="box">
+            Select Target Job Role
+        </label>
+
+        <select id="targetRole">
+
+            <option value="">
+                Select Job Role
+            </option>
+
+            <option value="Web Developer">
+                Web Developer
+            </option>
+
+            <option value="Python Developer">
+                Python Developer
+            </option>
+
+            <option value="Data Analyst">
+                Data Analyst
+            </option>
+
+            <option value="Software Developer">
+                Software Developer
+            </option>
+
+        </select>
+
+
+        <!-- Student Skills -->
+
+        <label class="box">
+            Enter Your Skills
+        </label>
+
+        <input
+            type="text"
+            id="studentSkills"
+            placeholder="Example: HTML, CSS, JavaScript"
+        >
+
+        <p>
+            Enter multiple skills separated by commas.
+        </p>
+
+
+        <!-- Analyze Button -->
+
+        <button onclick="analyzeSkills()">
+            Analyze My Skills
+        </button>
+
+
+        <hr>
+
+
+        <!-- Analysis Result -->
+
+        <h2>Analysis Result</h2>
+
+        <div id="analysisResult">
+
+            <p>
+                Match Percentage:
+                <strong id="matchPercentage">0%</strong>
+            </p>
+
+            <p>
+                Matched Skills:
+                <span id="matchedSkills">None</span>
+            </p>
+
+            <p>
+                Missing Skills:
+                <span id="missingSkills">None</span>
+            </p>
+
+        </div>
+
+
+        <br>
+
+        <button onclick="goToStudentDashboard()">
+            Back to Student Dashboard
+        </button>
+
+        <button onclick="logout()">
+            Logout
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
