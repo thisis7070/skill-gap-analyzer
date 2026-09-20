@@ -15,34 +15,34 @@
 
         <h2>Welcome Back 👋</h2>
 
-        <form id="loginForm">
+        <form id="loginForm" method="POST" action="/login/">
+            {% csrf_token %}
 
             <label class="box">Role</label>
 
-            <select id="role">
+            <select id="role" name="role">
                 <option value="">Select Role</option>
                 <option value="student">Student</option>
                 <option value="admin">Admin</option>
             </select>
-
 
             <label class="box">Name / ID</label>
 
             <input
                 type="text"
                 id="userId"
+                name="userId"
                 placeholder="Enter your name or ID"
             >
-
 
             <label class="box">Password</label>
 
             <input
                 type="password"
                 id="password"
+                name="password"
                 placeholder="Enter your password"
             >
-
 
             <button type="submit">
                 Login
